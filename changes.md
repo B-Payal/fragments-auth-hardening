@@ -204,4 +204,4 @@ The application was hardened by:
 * Restricting CORS and adding CSRF protection.
 * Adding server-side token invalidation on logout.
 
-These changes significantly improve authentication, authorization, and session security while maintaining existing application functionality.
+These changes significantly improve authentication, authorization, and session security while maintaining existing app functionality.
